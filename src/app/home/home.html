@@ -1,0 +1,47 @@
+<section class="container text-center mt-5">
+  <h1 class="display-4">Explora Servicios Digitales</h1>
+  <p class="lead">Descubre experiencias educativas, tecnológicas y más</p>
+
+  <a routerLink="/servicios" class="btn btn-primary btn-lg">
+    Ver servicios
+  </a>
+</section>
+
+<!-- DESTACADOS -->
+<section class="container mt-5">
+  <h2 class="text-center mb-4">Servicios destacados</h2>
+
+  <div class="row">
+
+    <div class="col-md-4">
+      <div class="card shadow" (click)="irDetalle(1)" style="cursor:pointer;">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" class="card-img-top">
+        <div class="card-body">
+          <h5>Programación Web</h5>
+          <p>Aprende desarrollo desde cero</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow" (click)="irDetalle(2)" style="cursor:pointer;">
+        <img src="https://images.unsplash.com/photo-1557838923-2985c318be48" class="card-img-top">
+        <div class="card-body">
+          <h5>Marketing Digital</h5>
+          <p>Impulsa tu negocio online</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow" (click)="irDetalle(4)" style="cursor:pointer;">
+        <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" class="card-img-top">
+        <div class="card-body">
+          <h5>Turismo</h5>
+          <p>Explora nuevas experiencias</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>

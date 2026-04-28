@@ -1,0 +1,46 @@
+<div class="container mt-4">
+
+  <!-- AGREGAR SERVICIO -->
+  <div class="card p-3 mb-4 shadow-sm">
+    <h4>Agregar servicio</h4>
+
+    <div class="d-flex gap-2">
+      <input [(ngModel)]="nuevoServicio" 
+             class="form-control" 
+             placeholder="Nombre del servicio">
+
+      <button class="btn btn-success" (click)="agregarServicio()">
+        Agregar
+      </button>
+    </div>
+  </div>
+
+  <!-- LISTADO EN CARDS -->
+  <div class="row">
+
+    <div class="col-md-4 mb-4" *ngFor="let s of servicios">
+
+      <div class="card h-100 shadow-sm">
+
+        <img [src]="s.imagen" 
+             class="card-img-top" 
+             alt="imagen servicio">
+
+        <div class="card-body d-flex flex-column">
+
+          <h5 class="card-title">{{ s.nombre }}</h5>
+          <p class="card-text">{{ s.descripcion }}</p>
+
+          <button class="btn btn-primary mt-auto">
+            Ver detalle
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
